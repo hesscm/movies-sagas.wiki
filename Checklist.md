@@ -24,7 +24,7 @@
 - [ ] grids?
 - [ ] README
 - [x] maintain details page on refresh
-- [ ]add an edit page
+- [ ] add an edit page
    - [ ] more details here
 - [ ] display the genres on the movie list page
 - [x] let user select multiple genres when adding
