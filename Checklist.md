@@ -19,14 +19,14 @@
 - [x] 'Save' button that goes to home page and dispatches the object to redux
 
 ## Stretch Goals
-- [ ] style style style
+- [x] style style style
 - [ ] cards?
 - [ ] grids?
-- [ ] README
+- [x] README
 - [x] maintain details page on refresh
 - [ ] add an edit page
    - [ ] more details here
-- [ ] display the genres on the movie list page
+- [x] display the genres on the movie list page
 - [x] let user select multiple genres when adding
    - [x] change insert statement in post
 - [ ] move sagas and reducers into their own components
